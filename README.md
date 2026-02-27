@@ -1,7 +1,8 @@
-# Backend API Example
+# Backend API
 
-This project provides a simple Express-based backend with REST APIs for products, users, cart, and orders. It includes:
+This project provides a simple Express-based backend with REST APIs for products, users, cart, and orders.
 
+It includes:
 - Data validation using `express-validator`.
 - Middleware for logging and error handling.
 - Simple in-memory storage for demonstration.
@@ -19,3 +20,4 @@ This project provides a simple Express-based backend with REST APIs for products
 npm install
 npm run dev   # uses nodemon
 ```
+
